@@ -1,6 +1,6 @@
 {
   "name": "dsh-codeisland-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Forward DeepSeek Harness agent activity (sessions, tools, approvals) to CodeIsland's notch over its Unix socket — no dsh-island, no extra panel.",
   "type": "module",
   "main": "index.js",
