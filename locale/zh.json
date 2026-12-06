@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CodeIsland连接桥",
+    "description": "把 DeepSeek Harness 的会话、工具调用和审批实时转发到 CodeIsland 刘海面板。"
+  }
+}

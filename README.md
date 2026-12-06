@@ -1,5 +1,7 @@
 # dsh-codeisland-bridge
 
+**CodeIsland连接桥**（English: **CodeIsland Bridge**）
+
 把 DeepSeek Harness（DSH）的会话、工具调用、审批实时转发到 **CodeIsland** 刘海面板。
 
 CodeIsland 对 DSH 只内置了「来源标签」（`source: dsh`），**不会**主动读取 DSH 的任何状态；它唯一的事件入口是 `/tmp/codeisland-<uid>.sock` 上的 hook JSON。本插件就是那个发射器：一个不拉起面板、不读会话日志的纯转发插件。
